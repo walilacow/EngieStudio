@@ -31,23 +31,26 @@
 <script type="application/ld+json">{{ entry | appSchema(address, share) | safe }}</script>
 {% endif %}<link rel="icon" type="image/png" href="{{ '/assets/brand/icon.png' | url }}">
 <link rel="apple-touch-icon" href="{{ '/assets/brand/icon.png' | url }}">
+<link rel="preload" href="{{ '/assets/fonts/sign.woff2' | url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/site.css' | url }}">
 </head>
 <body>
 <a class="skip" href="#main">{{ t.skip }}</a>
 <header class="top">
-<a class="brand" href="{{ t.home | url }}"><img src="{{ '/assets/brand/engie.png' | url }}" width="323" height="247" alt=""><span>{{ t.studio }}</span></a>
+<a class="brand" href="{{ t.home | url }}"><img src="{{ '/assets/brand/engie.png' | url }}" width="323" height="247" alt=""><span class="type">{{ t.studio }}</span></a>
 <a class="switch" href="{{ (entry.switchUrl if entry else locales['en' if key == 'zh' else 'zh'].home) | url }}" lang="{{ t.switchLang }}" hreflang="{{ t.switchLang }}">{{ t.switchLabel }}</a>
 </header>
 <main id="main">
 {{ content | safe }}
 </main>
 <footer class="foot">
-<p class="foot-name">小盜工作室 <span lang="en">EngieStudio</span></p>
+<div class="foot-in">
+<p class="type foot-name">小盜工作室 <span lang="en">EngieStudio</span></p>
 <p>{{ t.contact }} <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
 <p class="fine">{{ t.sourceBefore }}{{ store.fetched | longDate(key) }}{{ t.sourceAfter }}</p>
 <p class="fine">{{ t.trademark }}</p>
 <p class="fine">Copyright © 2026 小盜. All rights reserved.</p>
+</div>
 </footer>
 </body>
 </html>

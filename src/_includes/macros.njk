@@ -8,3 +8,11 @@
 {%- set folder = "/assets/apps/" + app.slug + "/" + region + "/" -%}
 <img class="icon" src="{{ (folder + 'icon-512.webp') | url }}" srcset="{{ (folder + 'icon-160.webp') | url }} 160w, {{ (folder + 'icon-512.webp') | url }} 512w" sizes="(min-width: 800px) 220px, 150px" width="512" height="512" alt=""{% if not eager %} loading="lazy"{% endif %} decoding="async">
 {%- endmacro %}
+
+{% macro signs(pages, key, region, skip) %}
+<ul class="signs">
+{% for entry in pages %}{% if entry.key == key and entry.app.slug != skip %}
+<li><a class="sign" data-tone="{{ entry.app.tone }}" style="--band: {{ entry.app.color }}" href="{{ entry.url | url }}"><img src="{{ ('/assets/apps/' + entry.app.slug + '/' + region + '/icon-512.webp') | url }}" srcset="{{ ('/assets/apps/' + entry.app.slug + '/' + region + '/icon-160.webp') | url }} 160w, {{ ('/assets/apps/' + entry.app.slug + '/' + region + '/icon-512.webp') | url }} 512w" sizes="120px" width="512" height="512" alt=""><span class="type sign-job">{{ entry.copy.job }}</span></a></li>
+{% endif %}{% endfor %}
+</ul>
+{% endmacro %}

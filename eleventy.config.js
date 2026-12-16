@@ -1,3 +1,5 @@
+import { writeFonts } from "./fonts.js";
+
 const numerals = {
   zh: ["零", "一", "兩", "三", "四", "五", "六", "七", "八", "九", "十"],
   en: ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
@@ -22,8 +24,14 @@ function price(item, key) {
 export default function (config) {
   config.addPassthroughCopy({ "src/assets": "assets" });
 
+  config.on("eleventy.after", async ({ directories, results }) => {
+    const pages = results.filter((page) => page.outputPath.endsWith(".html")).map((page) => page.content);
+    await writeFonts(pages, directories.output);
+  });
+
   config.addFilter("numeral", (count, key) => numerals[key][count] ?? String(count));
   config.addFilter("price", price);
+  config.addFilter("clauses", (text) => text.split(/(?<=，)/));
   config.addFilter("osVersion", (value) => value.replace(/\.0$/, ""));
   config.addFilter("list", (items, key) =>
     key === "zh" ? items.join("、") : new Intl.ListFormat("en", { type: "conjunction" }).format(items)

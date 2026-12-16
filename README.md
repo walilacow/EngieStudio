@@ -22,3 +22,7 @@
 推到 `main` 會自動部署到 GitHub Pages。每週一台北時間上午 9:17 也會自動更新價格與版本並重新部署。
 
 repo 連續 60 天沒有活動時，GitHub 會停用排程，要到 Actions 頁面重新啟用。
+
+## 字體
+
+標題用 WDXL Lubrifont TC，內文用粉圓體 Huninn，都採 SIL Open Font License 1.1，授權全文在 `fonts/`。建置時只保留頁面用到的字。
