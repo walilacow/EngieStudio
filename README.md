@@ -19,4 +19,6 @@
 1. 在 `src/_data/catalog.json` 加一筆，`id` 是 App Store 的 App ID。美國商店買不到的 App，`en` 用 `"card": true` 的簡短寫法。
 2. 依序執行 `npm run fetch -- --images`、`npm run share`、`npm run build`、`npm run check`。
 
-推到 `main` 會自動部署到 GitHub Pages。
+推到 `main` 會自動部署到 GitHub Pages。每週一台北時間上午 9:17 也會自動更新價格與版本並重新部署。
+
+repo 連續 60 天沒有活動時，GitHub 會停用排程，要到 Actions 頁面重新啟用。
