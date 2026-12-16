@@ -37,7 +37,7 @@
 <body>
 <a class="skip" href="#main">{{ t.skip }}</a>
 <header class="top">
-<a class="brand" href="{{ t.home | url }}"><img src="{{ '/assets/brand/engie.png' | url }}" width="323" height="247" alt=""><span class="type">{{ t.studio }}</span></a>
+{% if entry or missing %}<a class="brand" href="{{ t.home | url }}"><img src="{{ '/assets/brand/engie.png' | url }}" width="323" height="247" alt=""><span class="type">{{ t.studio }}</span></a>{% endif %}
 <a class="switch" href="{{ (entry.switchUrl if entry else locales['en' if key == 'zh' else 'zh'].home) | url }}" lang="{{ t.switchLang }}" hreflang="{{ t.switchLang }}">{{ t.switchLabel }}</a>
 </header>
 <main id="main">

@@ -1,7 +1,7 @@
 {% import "macros.njk" as ui %}
 {% set t = locales[key] %}
 <section class="banner">
-<h1><span>{{ t.heroFirst }}</span> <span>{{ catalog.length | numeral(key) }}{{ t.heroLast }}</span></h1>
+<h1>{{ t.studio }}</h1>
 <img src="{{ '/assets/brand/engie.png' | url }}" width="323" height="247" alt="{{ t.engieAlt }}">
 </section>
 <p class="plate">{{ t.heroText }}</p>

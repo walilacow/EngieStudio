@@ -32,7 +32,8 @@ const style = `
   .front img { flex: none; width: 320px; border: 7px solid #f3f3ee; border-radius: 22%; }
   .awning { height: 64px; background: repeating-linear-gradient(90deg, var(--band) 0 36px, #fff 36px 72px); -webkit-mask: radial-gradient(circle at 18px 46px, #000 18px, transparent 18.5px) 0 0 / 36px 100%, linear-gradient(#000 0 0) 0 0 / 100% 46px no-repeat; }
   .studio { padding: 4px 48px 18px; font-size: 48px; color: #c01d18; }
-  .banner { margin: 30px 50px 0; padding: 16px 36px 20px; background: #d3251f; color: #fff; box-shadow: 0 12px 0 #8f1511; }
+  .banner { display: flex; justify-content: space-between; align-items: flex-end; height: 160px; margin: 30px 50px 0; padding: 0 36px 14px; background: #d3251f; color: #fff; box-shadow: 0 12px 0 #8f1511; }
+  .banner img { margin-bottom: -14px; }
   .rail { display: flex; justify-content: space-between; margin: 34px 50px 0; border-top: 14px solid #44504e; }
   .sign { width: 122px; height: 366px; margin-top: 18px; padding: 6px 12px; background: var(--band); border: 6px solid #f3f3ee; box-shadow: 8px 9px 0 #0003; }
   .sign img { width: 100%; border-radius: 22%; }
@@ -53,7 +54,11 @@ async function render(name, body) {
     "--window-size=1200,800",
     `--screenshot=${raw}`,
     pathToFileURL(source).href
-  ]);
+  ], { timeout: 120000 }).catch((error) => {
+    const written = error.stderr?.includes("bytes written to file");
+    const stuckClosing = error.killed || error.stderr?.includes("Teardown watchdog expired");
+    if (!written || !stuckClosing) throw error;
+  });
   await sharp(raw).extract({ left: 0, top: 0, width: 1200, height: 630 }).png({ palette: true }).toFile(path.join(output, name));
   console.log(name);
 }
@@ -76,12 +81,12 @@ for (const { app, key, data, copy } of pages) {
   );
 }
 
-for (const [key, numeral] of [["zh", "八"], ["en", "eight"]]) {
+for (const key of ["zh", "en"]) {
   const signs = await Promise.all(
     catalog.map(async (app) => `<div class="sign" style="--band: ${app.color}; color: ${ink(app)}"><img src="${await inline(iconFile(app.slug, "tw"))}">${key === "zh" ? `<p>${app.zh.job}</p>` : `<p style="font-size: 40px">${app.en.job}</p>`}</div>`)
   );
   await render(
     `home-${key}.png`,
-    `<main lang="${locales[key].lang}"><h1 class="banner" style="font-size: 112px">${locales[key].heroFirst}${key === "en" ? " " : ""}${numeral}${locales[key].heroLast}</h1><div class="rail">${signs.join("")}</div></main>`
+    `<main lang="${locales[key].lang}"><div class="banner"><h1 style="font-size: 124px">${locales[key].studio}</h1><img src="${await inline(path.join(assets, "brand/engie.png"))}" width="210"></div><div class="rail">${signs.join("")}</div></main>`
   );
 }

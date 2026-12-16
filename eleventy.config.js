@@ -1,9 +1,5 @@
 import { writeFonts } from "./fonts.js";
 
-const numerals = {
-  zh: ["零", "一", "兩", "三", "四", "五", "六", "七", "八", "九", "十"],
-  en: ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
-};
 const languages = {
   zh: { ZH: "繁體中文", EN: "英文", JA: "日文", KO: "韓文", AR: "阿拉伯文" },
   en: { EN: "English", ZH: "Traditional Chinese", JA: "Japanese", KO: "Korean", AR: "Arabic" }
@@ -29,7 +25,6 @@ export default function (config) {
     await writeFonts(pages, directories.output);
   });
 
-  config.addFilter("numeral", (count, key) => numerals[key][count] ?? String(count));
   config.addFilter("price", price);
   config.addFilter("clauses", (text) => text.split(/(?<=，)/));
   config.addFilter("osVersion", (value) => value.replace(/\.0$/, ""));
