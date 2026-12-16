@@ -1,0 +1,1543 @@
+{
+  "fetched": "2026-12-16T14:47:54.207Z",
+  "apps": {
+    "hellomusic": {
+      "id": 6816491170,
+      "tw": {
+        "name": "喵喵練團趣",
+        "price": 0,
+        "currency": "TWD",
+        "formattedPrice": "免費",
+        "version": "2.0",
+        "updated": "2026-11-15T06:38:02Z",
+        "minimumOs": "18.0",
+        "rating": "4+",
+        "languages": [
+          "AR",
+          "EN",
+          "JA",
+          "KO",
+          "ZH"
+        ],
+        "genre": "Music",
+        "source": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/bc/0e/13bc0e9c-eda9-a820-a82f-e6663c8206d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/de/2b/b0de2bb2-4812-4edc-b0fb-03ac6908346b/01.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/a6/d0/bba6d0cd-18fb-8c33-773f-db12969d0e1c/02.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/b6/ba/f4b6ba23-97ed-bfb0-947c-b6e956385c53/03.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/f9/c8/65f9c878-bd83-8a7b-712a-c271fc03f604/04.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/54/65/b4546589-be08-efea-d3a4-c3cd5721dbd0/05.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/fe/e0/9afee00f-2b46-9109-f9c7-886d36ed619c/06.png/320x480bb.jpg"
+        ],
+        "images": {
+          "icon": [
+            {
+              "file": "icon-160.webp",
+              "width": 160,
+              "height": 160
+            },
+            {
+              "file": "icon-512.webp",
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "shots": [
+            [
+              {
+                "file": "01-360.webp",
+                "width": 360,
+                "height": 758
+              },
+              {
+                "file": "01-720.webp",
+                "width": 720,
+                "height": 1516
+              }
+            ],
+            [
+              {
+                "file": "02-360.webp",
+                "width": 360,
+                "height": 758
+              },
+              {
+                "file": "02-720.webp",
+                "width": 720,
+                "height": 1516
+              }
+            ],
+            [
+              {
+                "file": "03-360.webp",
+                "width": 360,
+                "height": 758
+              },
+              {
+                "file": "03-720.webp",
+                "width": 720,
+                "height": 1516
+              }
+            ],
+            [
+              {
+                "file": "04-360.webp",
+                "width": 360,
+                "height": 758
+              },
+              {
+                "file": "04-720.webp",
+                "width": 720,
+                "height": 1516
+              }
+            ],
+            [
+              {
+                "file": "05-360.webp",
+                "width": 360,
+                "height": 758
+              },
+              {
+                "file": "05-720.webp",
+                "width": 720,
+                "height": 1516
+              }
+            ],
+            [
+              {
+                "file": "06-360.webp",
+                "width": 360,
+                "height": 758
+              },
+              {
+                "file": "06-720.webp",
+                "width": 720,
+                "height": 1516
+              }
+            ]
+          ]
+        }
+      },
+      "us": {
+        "name": "HelloMusic – Metronome & Tuner",
+        "price": 0,
+        "currency": "USD",
+        "formattedPrice": "Free",
+        "version": "2.0",
+        "updated": "2026-11-15T06:38:02Z",
+        "minimumOs": "18.0",
+        "rating": "4+",
+        "languages": [
+          "AR",
+          "EN",
+          "JA",
+          "KO",
+          "ZH"
+        ],
+        "genre": "Music",
+        "source": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/bc/0e/13bc0e9c-eda9-a820-a82f-e6663c8206d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/0d/45/b40d45e7-d0e8-ba83-35e7-72c87273b7e7/01.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/d1/43/02d14376-aff1-169e-ffae-640677aef499/02.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/0c/36/380c361b-75af-0dac-033b-ca3331214e5b/03.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/62/68/f7626891-72e4-89fe-82b8-67e81d30d061/04.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/37/02/3037029d-5ee6-d28a-d854-5c4ddfcfff7b/05.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/98/4b/d5984b3b-2ca7-d2b9-e7f4-6d9ce2858805/06.png/320x480bb.jpg"
+        ],
+        "images": {
+          "icon": [
+            {
+              "file": "icon-160.webp",
+              "width": 160,
+              "height": 160
+            },
+            {
+              "file": "icon-512.webp",
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "shots": [
+            [
+              {
+                "file": "01-360.webp",
+                "width": 360,
+                "height": 758
+              },
+              {
+                "file": "01-720.webp",
+                "width": 720,
+                "height": 1516
+              }
+            ],
+            [
+              {
+                "file": "02-360.webp",
+                "width": 360,
+                "height": 758
+              },
+              {
+                "file": "02-720.webp",
+                "width": 720,
+                "height": 1516
+              }
+            ],
+            [
+              {
+                "file": "03-360.webp",
+                "width": 360,
+                "height": 758
+              },
+              {
+                "file": "03-720.webp",
+                "width": 720,
+                "height": 1516
+              }
+            ],
+            [
+              {
+                "file": "04-360.webp",
+                "width": 360,
+                "height": 758
+              },
+              {
+                "file": "04-720.webp",
+                "width": 720,
+                "height": 1516
+              }
+            ],
+            [
+              {
+                "file": "05-360.webp",
+                "width": 360,
+                "height": 758
+              },
+              {
+                "file": "05-720.webp",
+                "width": 720,
+                "height": 1516
+              }
+            ],
+            [
+              {
+                "file": "06-360.webp",
+                "width": 360,
+                "height": 758
+              },
+              {
+                "file": "06-720.webp",
+                "width": 720,
+                "height": 1516
+              }
+            ]
+          ]
+        }
+      }
+    },
+    "meow-cocktail": {
+      "id": 6837874162,
+      "tw": {
+        "name": "喵喵愛喝酒",
+        "price": 0,
+        "currency": "TWD",
+        "formattedPrice": "免費",
+        "version": "1.2.1",
+        "updated": "2026-12-08T20:42:21Z",
+        "minimumOs": "18.0",
+        "rating": "17+",
+        "languages": [
+          "ZH"
+        ],
+        "genre": "Food & Drink",
+        "source": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/27/d9/aa27d915-92f4-86f6-aa54-5a529ad588f8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/a5/7f/dda57f01-6d74-e074-cdab-638fe48891e3/01-recipes.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/bb/c5/8ebbc590-684e-f844-62ab-f0f1476b1f2d/02-recipe-detail.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/fc/46/dcfc46ca-9daa-7fb4-d677-f160c840eee0/03-my-recipes.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/98/32/b2983227-cb31-9917-68d8-3d055e222a34/04-knowledge.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/01/5c/1b015c4a-e748-ebdd-faab-e5f8458c672c/05-glossary-term.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/f1/75/31f175fd-da10-8929-d371-eb3440e295b3/06-local.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/d9/c0/e6d9c023-4097-6acb-def4-f619220715cf/07-transit-route.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/14/e4/a714e4c0-478c-ea5a-dd60-07f93b9b32cd/08-age-gate.png/320x480bb.jpg"
+        ],
+        "images": {
+          "icon": [
+            {
+              "file": "icon-160.webp",
+              "width": 160,
+              "height": 160
+            },
+            {
+              "file": "icon-512.webp",
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "shots": [
+            [
+              {
+                "file": "01-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "01-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ],
+            [
+              {
+                "file": "02-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "02-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ],
+            [
+              {
+                "file": "03-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "03-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ],
+            [
+              {
+                "file": "04-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "04-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ],
+            [
+              {
+                "file": "05-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "05-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ],
+            [
+              {
+                "file": "06-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "06-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ],
+            [
+              {
+                "file": "07-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "07-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ],
+            [
+              {
+                "file": "08-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "08-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ]
+          ]
+        }
+      },
+      "us": null
+    },
+    "no-poop-twice": {
+      "id": 6835083170,
+      "tw": {
+        "name": "大便不吃第二次",
+        "price": 0,
+        "currency": "TWD",
+        "formattedPrice": "免費",
+        "version": "1.0",
+        "updated": "2026-11-20T21:06:35Z",
+        "minimumOs": "18.0",
+        "rating": "4+",
+        "languages": [
+          "EN",
+          "JA",
+          "ZH"
+        ],
+        "genre": "Food & Drink",
+        "source": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/b9/a7/95b9a71b-11ca-7497-a5f9-b6175d0de635/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/4a/14/394a14fb-ba0b-7b13-16d0-572a5b465522/01.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/8a/71/908a716f-f088-807d-8eb5-d33503d33599/02.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/0e/5d/540e5dea-3689-c99f-457b-e37948b58e7d/03.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/cd/8f/facd8fa0-383c-fbe8-d3e8-ae413eb2c754/04.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/26/85/87268529-b04c-b330-fab5-729f9818cf53/05.jpg/320x480bb.jpg"
+        ],
+        "images": {
+          "icon": [
+            {
+              "file": "icon-160.webp",
+              "width": 160,
+              "height": 160
+            },
+            {
+              "file": "icon-512.webp",
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "shots": [
+            [
+              {
+                "file": "01-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "01-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "02-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "02-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "03-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "03-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "04-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "04-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "05-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "05-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ]
+          ]
+        }
+      },
+      "us": {
+        "name": "No Poop Twice",
+        "price": 0,
+        "currency": "USD",
+        "formattedPrice": "Free",
+        "version": "1.0",
+        "updated": "2026-11-20T21:06:35Z",
+        "minimumOs": "18.0",
+        "rating": "4+",
+        "languages": [
+          "EN",
+          "JA",
+          "ZH"
+        ],
+        "genre": "Food & Drink",
+        "source": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/b9/a7/95b9a71b-11ca-7497-a5f9-b6175d0de635/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/d9/df/69d9df04-49a8-e1ab-b51d-2fd235bc6feb/01.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/b6/25/c7b6254b-9db3-36b4-c4c1-9d32c62d527a/02.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/95/e5/ca95e523-b131-847b-a568-de6008fe0d25/03.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/fe/54/75fe543b-986e-0263-88fc-36d3112917f8/04.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/70/13/8c70136d-8793-b05a-691e-22503bc02fd9/05.jpg/320x480bb.jpg"
+        ],
+        "images": {
+          "icon": [
+            {
+              "file": "icon-160.webp",
+              "width": 160,
+              "height": 160
+            },
+            {
+              "file": "icon-512.webp",
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "shots": [
+            [
+              {
+                "file": "01-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "01-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "02-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "02-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "03-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "03-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "04-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "04-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "05-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "05-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ]
+          ]
+        }
+      }
+    },
+    "phone-checkup": {
+      "id": 6831484525,
+      "tw": {
+        "name": "數俗幫你檢查手機",
+        "price": 0,
+        "currency": "TWD",
+        "formattedPrice": "免費",
+        "version": "1.0",
+        "updated": "2026-11-23T16:06:18Z",
+        "minimumOs": "17.0",
+        "rating": "4+",
+        "languages": [
+          "EN",
+          "JA",
+          "ZH"
+        ],
+        "genre": "Utilities",
+        "source": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/1f/f8/131ff80a-d221-e395-f0f0-e1029094b771/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/1b/73/431b7363-6d69-68dd-6591-546634576e09/1-home-6.3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/59/3b/99593be8-4cb7-12ca-3aaf-b8227631f6ce/2-scanning-6.3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/41/4d/4e414df9-cb31-b8e8-82e0-91af26a710d0/3-similar-photos-6.3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/4b/1d/864b1d80-8a5f-7af8-b0fc-aa8c5a7fee15/4-pick-6.3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/63/4f/84634feb-636a-32f7-9cc7-7fb1b76a6909/5-category-6.3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/c0/7e/a4c07e84-178b-530c-292f-d2e421fc228d/6-privacy-6.3.png/320x480bb.jpg"
+        ],
+        "images": {
+          "icon": [
+            {
+              "file": "icon-160.webp",
+              "width": 160,
+              "height": 160
+            },
+            {
+              "file": "icon-512.webp",
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "shots": [
+            [
+              {
+                "file": "01-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "01-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "02-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "02-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "03-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "03-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "04-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "04-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "05-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "05-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "06-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "06-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ]
+          ]
+        }
+      },
+      "us": {
+        "name": "Phone Checkup by EngieStudio",
+        "price": 0,
+        "currency": "USD",
+        "formattedPrice": "Free",
+        "version": "1.0",
+        "updated": "2026-11-23T16:06:18Z",
+        "minimumOs": "17.0",
+        "rating": "4+",
+        "languages": [
+          "EN",
+          "JA",
+          "ZH"
+        ],
+        "genre": "Utilities",
+        "source": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/1f/f8/131ff80a-d221-e395-f0f0-e1029094b771/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/8a/dd/cc8add4a-1cb5-a2f8-1b1f-f4f271a7bf4a/1-home-6.3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/9e/4b/be9e4b0c-72fa-12d5-54c4-0e8f18924b7a/2-scanning-6.3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/6a/02/286a02b9-f0c3-4368-8a99-a340f8258d2d/3-similar-photos-6.3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/d6/40/ecd6406d-116d-4718-8e40-6a665072e194/4-pick-6.3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/3e/e9/1a3ee995-6037-9a73-18dd-617c03359b0f/5-category-6.3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/c6/97/19c6978e-0c65-bc57-1331-eed558fa1427/6-privacy-6.3.png/320x480bb.jpg"
+        ],
+        "images": {
+          "icon": [
+            {
+              "file": "icon-160.webp",
+              "width": 160,
+              "height": 160
+            },
+            {
+              "file": "icon-512.webp",
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "shots": [
+            [
+              {
+                "file": "01-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "01-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "02-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "02-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "03-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "03-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "04-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "04-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "05-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "05-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "06-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "06-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ]
+          ]
+        }
+      }
+    },
+    "meowmeow-sleep": {
+      "id": 6824382832,
+      "tw": {
+        "name": "喵喵好眠",
+        "price": 60,
+        "currency": "TWD",
+        "formattedPrice": "$60.00",
+        "version": "1.0",
+        "updated": "2026-10-23T13:30:54Z",
+        "minimumOs": "26.0",
+        "rating": "4+",
+        "languages": [
+          "EN",
+          "JA",
+          "KO",
+          "ZH"
+        ],
+        "genre": "Health & Fitness",
+        "source": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/ae/60/76ae6056-80a3-fca2-3013-4cf6db4601f9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/55/ff/c055ffef-ec69-3c5e-b91a-f7c91adce603/01-home.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/a3/3e/69a33eb0-df90-6fce-1ec8-b48c321ddf4f/02-playback.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/79/71/1d7971aa-ad31-7fbe-9866-f8de67a3f56f/03-flow.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/dd/28/22dd28e9-d91b-d150-eadc-5245d67a901b/04-step.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/63/66/e66366c4-07fb-efbf-d1eb-c356219fb677/05-tomorrow-note.png/320x480bb.jpg"
+        ],
+        "images": {
+          "icon": [
+            {
+              "file": "icon-160.webp",
+              "width": 160,
+              "height": 160
+            },
+            {
+              "file": "icon-512.webp",
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "shots": [
+            [
+              {
+                "file": "01-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "01-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "02-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "02-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "03-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "03-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "04-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "04-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "05-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "05-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ]
+          ]
+        }
+      },
+      "us": {
+        "name": "MeowMeow Sleep",
+        "price": 1.99,
+        "currency": "USD",
+        "formattedPrice": "$1.99",
+        "version": "1.0",
+        "updated": "2026-10-23T13:30:54Z",
+        "minimumOs": "26.0",
+        "rating": "4+",
+        "languages": [
+          "EN",
+          "JA",
+          "KO",
+          "ZH"
+        ],
+        "genre": "Health & Fitness",
+        "source": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/ae/60/76ae6056-80a3-fca2-3013-4cf6db4601f9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/8a/b6/ca8ab65b-c2f1-75ae-af97-2a7324944015/01-home.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/ac/43/9cac433b-9fcd-b622-6a79-e01f7b90bbfe/02-playback.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/0b/c2/c90bc26a-6d49-3e5e-e275-89c2f91bb199/03-flow.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/b0/20/56b0207c-5ab1-35c3-a21c-4216ff15ddc2/04-step.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/ae/e1/46aee1fd-e8f9-47fe-b100-319dd7abd2f9/05-tomorrow-note.png/320x480bb.jpg"
+        ],
+        "images": {
+          "icon": [
+            {
+              "file": "icon-160.webp",
+              "width": 160,
+              "height": 160
+            },
+            {
+              "file": "icon-512.webp",
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "shots": [
+            [
+              {
+                "file": "01-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "01-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "02-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "02-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "03-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "03-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "04-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "04-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "05-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "05-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ]
+          ]
+        }
+      }
+    },
+    "wakeup-alarm": {
+      "id": 6818830977,
+      "tw": {
+        "name": "08一定叫醒你",
+        "price": 30,
+        "currency": "TWD",
+        "formattedPrice": "$30.00",
+        "version": "1.2",
+        "updated": "2026-10-19T13:18:39Z",
+        "minimumOs": "26.0",
+        "rating": "4+",
+        "languages": [
+          "EN",
+          "ZH"
+        ],
+        "genre": "Utilities",
+        "source": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/97/09/3d9709b8-c850-36bd-0a2c-f8583b3584c0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/c7/76/47c776bc-27b4-b88b-af85-694bf925bedd/03-math.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/8a/2c/9a8a2cb2-98ac-d00d-d0d0-29c391339a7c/04-wrong.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/d3/52/f5d3527c-799b-a074-db36-f0c7269b6f5c/07-hint.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/86/5b/53865b6e-805a-3ad4-8990-9f2553caf216/05-memory.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/28/de/2828de1a-103e-55a1-4c5e-c81d33951d5d/06-passed.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/2c/3c/832c3c47-19ee-35ad-1cea-8851d240549f/00-awake-check.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/3e/59/ed3e5976-d3b6-5182-db14-4e873137b73b/01-home.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/bc/83/27bc8369-c190-c248-6577-0c36bc5ba3f7/02-ringtone.png/320x480bb.jpg"
+        ],
+        "images": {
+          "icon": [
+            {
+              "file": "icon-160.webp",
+              "width": 160,
+              "height": 160
+            },
+            {
+              "file": "icon-512.webp",
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "shots": [
+            [
+              {
+                "file": "01-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "01-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ],
+            [
+              {
+                "file": "02-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "02-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ],
+            [
+              {
+                "file": "03-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "03-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ],
+            [
+              {
+                "file": "04-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "04-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ],
+            [
+              {
+                "file": "05-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "05-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ],
+            [
+              {
+                "file": "06-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "06-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ],
+            [
+              {
+                "file": "07-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "07-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ],
+            [
+              {
+                "file": "08-360.webp",
+                "width": 360,
+                "height": 782
+              },
+              {
+                "file": "08-720.webp",
+                "width": 720,
+                "height": 1564
+              }
+            ]
+          ]
+        }
+      },
+      "us": null
+    },
+    "what-to-eat": {
+      "id": 6818322979,
+      "tw": {
+        "name": "吃什麼擂台",
+        "price": 0,
+        "currency": "TWD",
+        "formattedPrice": "免費",
+        "version": "1.0",
+        "updated": "2026-10-02T22:22:58Z",
+        "minimumOs": "18.0",
+        "rating": "4+",
+        "languages": [
+          "ZH"
+        ],
+        "genre": "Food & Drink",
+        "source": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/72/ce/5072ce27-05ea-8629-1f7b-5cca59bc8eba/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/0f/9a/ad0f9a90-7af1-dedd-4a4d-b82c07fc9129/01-arena.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/05/c0/4b05c073-7ba5-a203-cfa3-c359bdf09b31/02-tentative.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/3d/56/533d560f-e056-9333-4cd9-bd649a24a15d/03-champion.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/aa/9f/f4aa9f21-f151-5c2c-cad5-aed873dc27de/04-detail.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/4f/94/4b4f9449-e80d-9850-f7d3-a34e076dbd34/05-settings.png/320x480bb.jpg"
+        ],
+        "images": {
+          "icon": [
+            {
+              "file": "icon-160.webp",
+              "width": 160,
+              "height": 160
+            },
+            {
+              "file": "icon-512.webp",
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "shots": [
+            [
+              {
+                "file": "01-360.webp",
+                "width": 360,
+                "height": 779
+              },
+              {
+                "file": "01-720.webp",
+                "width": 720,
+                "height": 1558
+              }
+            ],
+            [
+              {
+                "file": "02-360.webp",
+                "width": 360,
+                "height": 779
+              },
+              {
+                "file": "02-720.webp",
+                "width": 720,
+                "height": 1558
+              }
+            ],
+            [
+              {
+                "file": "03-360.webp",
+                "width": 360,
+                "height": 779
+              },
+              {
+                "file": "03-720.webp",
+                "width": 720,
+                "height": 1558
+              }
+            ],
+            [
+              {
+                "file": "04-360.webp",
+                "width": 360,
+                "height": 779
+              },
+              {
+                "file": "04-720.webp",
+                "width": 720,
+                "height": 1558
+              }
+            ],
+            [
+              {
+                "file": "05-360.webp",
+                "width": 360,
+                "height": 779
+              },
+              {
+                "file": "05-720.webp",
+                "width": 720,
+                "height": 1558
+              }
+            ]
+          ]
+        }
+      },
+      "us": null
+    },
+    "meow-pimple-pop": {
+      "id": 6827572658,
+      "tw": {
+        "name": "喵喵擠痘痘",
+        "price": 30,
+        "currency": "TWD",
+        "formattedPrice": "$30.00",
+        "version": "1.0",
+        "updated": "2026-10-31T22:19:36Z",
+        "minimumOs": "17.0",
+        "rating": "9+",
+        "languages": [
+          "EN",
+          "JA",
+          "KO",
+          "ZH"
+        ],
+        "genre": "Games",
+        "source": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/59/f1/2759f164-4a0f-7c3a-8011-c93917c6403a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/ef/dd/e8efddbd-a020-8bed-f7c9-82e4cdd86a12/01-zoom.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/54/7f/f7547fe6-f7cb-31f0-7c15-41cb97c2a363/02-rub.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/f7/b0/e9f7b006-7fd6-347b-e434-d88777466c4c/03-burst.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/97/03/4d97034a-19d4-f236-a53e-c4d3df2af1c8/04-cleared.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/3d/1a/393d1ae4-1cd8-a4fc-c5d6-eb54f08808db/05-achievements.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/eb/f3/10ebf321-7fcb-1a45-511e-a1945743f970/06-faces-monster.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/34/92/f63492e2-db35-932a-a8e6-70170698f80a/06b-faces-animal.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/09/56/9f095665-fe4a-0412-63cb-b4b05233d4b3/07-home.png/320x480bb.jpg"
+        ],
+        "images": {
+          "icon": [
+            {
+              "file": "icon-160.webp",
+              "width": 160,
+              "height": 160
+            },
+            {
+              "file": "icon-512.webp",
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "shots": [
+            [
+              {
+                "file": "01-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "01-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "02-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "02-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "03-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "03-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "04-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "04-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "05-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "05-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "06-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "06-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "07-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "07-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "08-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "08-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ]
+          ]
+        }
+      },
+      "us": {
+        "name": "Meow Pimple Pop",
+        "price": 0.99,
+        "currency": "USD",
+        "formattedPrice": "$0.99",
+        "version": "1.0",
+        "updated": "2026-10-31T22:19:36Z",
+        "minimumOs": "17.0",
+        "rating": "9+",
+        "languages": [
+          "EN",
+          "JA",
+          "KO",
+          "ZH"
+        ],
+        "genre": "Games",
+        "source": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/59/f1/2759f164-4a0f-7c3a-8011-c93917c6403a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/43/9f/32439f23-9e5e-6f6a-31f9-05f9e90a2350/01-zoom.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/33/37/ae33377e-99be-fe25-3237-51bab68db89d/02-rub.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/94/3a/8d943a46-4b3a-17c0-d6a7-2bdb5eb238d0/03-burst.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/27/e5/e327e5ea-5848-1117-7a60-4254689613c3/04-cleared.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/74/73/bf74731e-8050-32f0-f617-afb310577f92/05-achievements.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/d6/51/57d6516e-5c82-eefe-c688-b4c7ddb6b530/06-faces-monster.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/da/5d/ecda5d72-8075-795b-7320-f35ad5dc048c/06b-faces-animal.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/b0/ac/b6b0acbf-a700-8a50-6950-5fd93d30089c/07-home.png/320x480bb.jpg"
+        ],
+        "images": {
+          "icon": [
+            {
+              "file": "icon-160.webp",
+              "width": 160,
+              "height": 160
+            },
+            {
+              "file": "icon-512.webp",
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "shots": [
+            [
+              {
+                "file": "01-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "01-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "02-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "02-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "03-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "03-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "04-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "04-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "05-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "05-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "06-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "06-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "07-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "07-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ],
+            [
+              {
+                "file": "08-360.webp",
+                "width": 360,
+                "height": 783
+              },
+              {
+                "file": "08-720.webp",
+                "width": 720,
+                "height": 1565
+              }
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

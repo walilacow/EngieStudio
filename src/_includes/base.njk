@@ -1,0 +1,53 @@
+{% set t = locales[key] -%}
+{% set path = entry.url if entry else page.url -%}
+{% set heading = entry.title if entry else (title or t.title) -%}
+{% set summary = entry.copy.line if entry else (description or t.description) -%}
+{% set address = site.origin + (path | url) -%}
+{% set share = site.origin + (("/assets/og/" + (entry.app.slug if entry else "home") + "-" + key + ".png") | url) -%}
+<!doctype html>
+<html lang="{{ t.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ heading }}</title>
+<meta name="description" content="{{ summary }}">
+<meta name="color-scheme" content="light dark">
+{% if missing %}<meta name="robots" content="noindex">
+{% else %}<link rel="canonical" href="{{ address }}">
+{% if not entry or entry.translated %}{% set zhPath = (("/apps/" + entry.app.slug + "/") if entry else "/") | url %}{% set enPath = (("/en/apps/" + entry.app.slug + "/") if entry else "/en/") | url -%}
+<link rel="alternate" hreflang="zh-Hant" href="{{ site.origin + zhPath }}">
+<link rel="alternate" hreflang="en" href="{{ site.origin + enPath }}">
+{% endif %}<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ t.studio }}">
+<meta property="og:locale" content="{{ t.ogLocale }}">
+<meta property="og:title" content="{{ heading }}">
+<meta property="og:description" content="{{ summary }}">
+<meta property="og:url" content="{{ address }}">
+<meta property="og:image" content="{{ share }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+{% endif %}{% if entry %}<meta name="apple-itunes-app" content="app-id={{ entry.app.id }}">
+<script type="application/ld+json">{{ entry | appSchema(address, share) | safe }}</script>
+{% endif %}<link rel="icon" type="image/png" href="{{ '/assets/brand/icon.png' | url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/brand/icon.png' | url }}">
+<link rel="stylesheet" href="{{ '/assets/site.css' | url }}">
+</head>
+<body>
+<a class="skip" href="#main">{{ t.skip }}</a>
+<header class="top">
+<a class="brand" href="{{ t.home | url }}"><img src="{{ '/assets/brand/engie.png' | url }}" width="323" height="247" alt=""><span>{{ t.studio }}</span></a>
+<a class="switch" href="{{ (entry.switchUrl if entry else locales['en' if key == 'zh' else 'zh'].home) | url }}" lang="{{ t.switchLang }}" hreflang="{{ t.switchLang }}">{{ t.switchLabel }}</a>
+</header>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer class="foot">
+<p class="foot-name">小盜工作室 <span lang="en">EngieStudio</span></p>
+<p>{{ t.contact }} <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+<p class="fine">{{ t.sourceBefore }}{{ store.fetched | longDate(key) }}{{ t.sourceAfter }}</p>
+<p class="fine">{{ t.trademark }}</p>
+<p class="fine">Copyright © 2026 小盜. All rights reserved.</p>
+</footer>
+</body>
+</html>

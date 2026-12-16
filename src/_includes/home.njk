@@ -1,0 +1,35 @@
+{% import "macros.njk" as ui %}
+{% set t = locales[key] %}
+<section class="hello">
+<img class="engie" src="{{ '/assets/brand/engie.png' | url }}" width="323" height="247" alt="{{ t.engieAlt }}">
+<div>
+<h1>{{ t.heroFirst }}<br>{{ catalog.length | numeral(key) }}{{ t.heroLast }}</h1>
+<p>{{ t.heroText }}</p>
+</div>
+</section>
+<div class="jobs">
+{% for entry in pages %}{% if entry.key == key %}
+<article class="job" data-tone="{{ entry.app.tone }}" style="--band: {{ entry.app.color }}">
+<div class="job-in">
+{{ ui.icon(entry.app, t.region, loop.first) }}
+<div class="job-text">
+<h2><a href="{{ entry.url | url }}"><span class="job-verb">{{ entry.copy.job }}</span> <span class="job-name">{{ entry.data.name }}</span></a></h2>
+<p>{{ entry.copy.line }}</p>
+<p class="tag">{{ entry.data | price(key) }}</p>
+</div>
+<div class="peek">{{ ui.shot(entry.app, entry.data, t.region, entry.app.peek, "", "(min-width: 800px) 280px, 60vw", loop.first) }}</div>
+</div>
+</article>
+{% endif %}{% endfor %}
+</div>
+{% if key == "en" %}
+<section class="also" id="also">
+<h2>{{ t.also }}</h2>
+<p>{{ t.alsoText }}</p>
+<ul>
+{% for app in catalog %}{% if app.en.card %}
+<li><a href="{{ ('/apps/' + app.slug + '/') | url }}" hreflang="zh-Hant">{{ ui.icon(app, "tw") }}<span><strong>{{ app.en.job }}</strong> <span lang="zh-Hant">{{ store.apps[app.slug].tw.name }}</span></span></a><p>{{ app.en.line }}</p></li>
+{% endif %}{% endfor %}
+</ul>
+</section>
+{% endif %}

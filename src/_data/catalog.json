@@ -1,0 +1,615 @@
+[
+  {
+    "id": 6816491170,
+    "slug": "hellomusic",
+    "color": "#f9d62e",
+    "tone": "light",
+    "devices": [
+      "iPhone",
+      "iPad",
+      "Apple Watch"
+    ],
+    "privacy": "https://walilacow.github.io/hellomusic-app/privacy.html",
+    "support": "https://walilacow.github.io/hellomusic-app/support.html",
+    "peek": 1,
+    "zh": {
+      "job": "陪你練團",
+      "line": "節拍器、調音器、扒歌工具，練團前開一個 App 就夠。",
+      "intro": "給樂手的練習工具箱。打拍子、對音、把一首歌放慢慢慢扒，都在同一個 App 裡，旁邊還有一隻貓看著你練。",
+      "features": [
+        {
+          "shot": 1,
+          "title": "拍子你來定",
+          "text": "BPM 從 20 到 300，轉動圓盤就能調。點一下拍點就改重音，也能跟著歌點幾下，讓它自己抓出速度。十多種拍型直接看樂譜挑。",
+          "alt": "節拍器畫面，速度 96，拍號 4/4"
+        },
+        {
+          "shot": 2,
+          "title": "鼓手看得懂的段落表",
+          "text": "把歌照前奏、主歌、副歌排好，每段各有自己的小節數、速度和拍號。演奏時大字顯示現在打到哪，換段前先提醒你。",
+          "alt": "曲目演奏畫面，顯示副歌第 5 小節，共 8 小節"
+        },
+        {
+          "shot": 3,
+          "title": "難的那段，放慢來",
+          "text": "匯入自己的歌，速度 25% 到 200%，升降 key 時保留人聲音色。用 A-B 循環把同一句反覆練到會。",
+          "alt": "歌曲調整畫面，升 2 個半音、速度 75%，並循環一個段落"
+        },
+        {
+          "shot": 4,
+          "title": "音準了，貓會跟你說",
+          "text": "即時顯示音名、偏差和頻率。吉他六條弦可以自動偵測，也能播參考音，用耳朵對。",
+          "alt": "調音器畫面，A4 準確，旁邊顯示準了喵"
+        }
+      ],
+      "gallery": [
+        5,
+        6
+      ],
+      "audience": "樂團樂手、鼓手、主唱，還有在家自己扒歌的人。",
+      "pricing": "免費下載，沒有廣告。進階功能分成 Pro 和 Pro Lv2，曲目想存更多首可以加購擴充包，都是一次買斷，不是訂閱。",
+      "privacy": "聲音都在手機上處理。按下錄音才會錄，錄音存在手機裡，不上傳。",
+      "notes": []
+    },
+    "en": {
+      "job": "Keeps your time",
+      "line": "A metronome, a tuner and tools for learning songs, all in one practice app.",
+      "intro": "A toolbox for musicians. Keep time, tune up, slow a song down until you can play it. A cat keeps you company the whole way.",
+      "features": [
+        {
+          "shot": 1,
+          "title": "Set the beat your way",
+          "text": "Turn the dial from 20 to 300 BPM. Tap a beat to change its accent, or tap along to a song to find its tempo. Pick from over a dozen rhythms written in real notation.",
+          "alt": "Metronome at 96 BPM in 4/4"
+        },
+        {
+          "shot": 2,
+          "title": "Song maps for drummers",
+          "text": "Lay out the intro, verse and chorus, each with its own bars, tempo and time signature. The current section shows in large type, and you get a warning before it changes.",
+          "alt": "A song playing, showing bar 5 of 8 in the chorus"
+        },
+        {
+          "shot": 3,
+          "title": "Slow down the hard part",
+          "text": "Import your own songs and play them at 25% to 200% speed. Change the key without the chipmunk effect, and loop one phrase until you have it.",
+          "alt": "Audio tools with pitch up 2 semitones, speed at 75% and a loop selected"
+        },
+        {
+          "shot": 4,
+          "title": "The cat tells you when you're in tune",
+          "text": "See the note, cents and frequency live. The tuner can detect your guitar strings automatically, or play a reference tone so you can tune by ear.",
+          "alt": "Tuner showing A4 in tune, with the cat saying In tune, meow"
+        }
+      ],
+      "gallery": [
+        5,
+        6
+      ],
+      "audience": "Band members, drummers, singers, and anyone learning songs by ear at home.",
+      "pricing": "Free to download, with no ads. Advanced features come in two levels, Pro and Pro Lv2, and expansion packs let you save more songs. All are one-time purchases, not subscriptions.",
+      "privacy": "All audio is processed on your device. Nothing is recorded unless you tap Record, and recordings are not uploaded.",
+      "notes": []
+    },
+    "crop": {
+      "top": 0.205,
+      "right": 0.108,
+      "bottom": 0.035,
+      "left": 0.108
+    }
+  },
+  {
+    "id": 6837874162,
+    "slug": "meow-cocktail",
+    "color": "#17351f",
+    "tone": "dark",
+    "devices": [
+      "iPhone",
+      "iPad"
+    ],
+    "privacy": "https://walilacow.github.io/EngieStudio-public-docs/cocktail/privacy.html",
+    "support": "https://walilacow.github.io/EngieStudio-public-docs/cocktail/support.html",
+    "peek": 2,
+    "zh": {
+      "job": "站吧台",
+      "line": "一本放在吧台後面的酒譜筆記本，順便告訴你捷運沿線哪裡有酒吧。",
+      "intro": "從經典調酒到自己亂調的那一杯，都有地方記。不想自己動手的晚上，就打開地圖找一間店。",
+      "features": [
+        {
+          "shot": 2,
+          "title": "每一杯都寫到會做",
+          "text": "收錄 150 多款調酒，每款都有成品插圖、材料比例、逐步做法和背景故事。毫升和盎司一鍵切換。",
+          "alt": "內格羅尼酒譜，列出琴酒、金巴利、甜香艾酒各 30 毫升"
+        },
+        {
+          "shot": 3,
+          "title": "自己的配方自己留",
+          "text": "新增創意酒譜，材料和步驟自由增減，每款最多放 5 張照片。",
+          "alt": "我的酒譜清單，有三份自己新增的酒譜"
+        },
+        {
+          "shot": 7,
+          "title": "沿著捷運找酒吧",
+          "text": "收錄台灣 300 多間酒吧、餐酒館和材料行。選一條捷運線，就能看到各站走路到得了的店。",
+          "alt": "在地頁的沿線檢視，列出文湖線六張犁站附近的酒吧"
+        },
+        {
+          "shot": 5,
+          "title": "看不懂的名詞，點一下",
+          "text": "技法、器材、知識文章，加上 250 個中英對照名詞。酒譜裡出現的名詞，點了就有說明。",
+          "alt": "金巴利的名詞說明，下方列出用到它的酒譜"
+        }
+      ],
+      "gallery": [
+        1,
+        4,
+        6
+      ],
+      "audience": "在家調酒的人，還有想找酒吧或買器材的人。",
+      "pricing": "完全免費，沒有廣告，沒有內購。",
+      "privacy": "不需要帳號。你的酒譜、照片和收藏存在手機裡，不會傳給我們。",
+      "notes": [
+        "本 App 的內容與酒類有關，僅供已年滿十八歲者使用。",
+        "禁止酒駕　飲酒過量有害健康　未滿十八歲禁止飲酒",
+        "店家的營業資訊以店家公告為準。",
+        "本 App 與國際調酒師協會（IBA）無隸屬或贊助關係。"
+      ],
+      "extra": {
+        "label": "在網頁上看酒譜",
+        "url": "https://walilacow.github.io/cocktail-site/"
+      }
+    },
+    "en": {
+      "card": true,
+      "job": "Tends bar",
+      "line": "150+ cocktail recipes, and bars along Taiwan's metro lines. For adults 18 and over."
+    }
+  },
+  {
+    "id": 6835083170,
+    "slug": "no-poop-twice",
+    "color": "#ffad66",
+    "tone": "light",
+    "devices": [
+      "iPhone"
+    ],
+    "privacy": "https://walilacow.github.io/EngieStudio-public-docs/foodlog/privacy.html",
+    "support": "https://walilacow.github.io/EngieStudio-public-docs/foodlog/support.html",
+    "peek": 1,
+    "zh": {
+      "job": "記住哪家雷",
+      "line": "只給你自己看的店家筆記，別再點到上次那家很雷的。",
+      "intro": "地圖上的星星都是別人給的。你自己吃過覺得怎樣，記在這裡，下次就不用靠記憶。",
+      "features": [
+        {
+          "shot": 4,
+          "title": "好吃、普通、雷",
+          "text": "每次吃完記一筆，只有三個選項，不用想要給幾顆星。想寫細一點，再加照片、花費和備註。",
+          "alt": "新增用餐紀錄，選了好吃"
+        },
+        {
+          "shot": 1,
+          "title": "踩過的雷，地圖上看得到",
+          "text": "三種評價用三種圖釘。走到哪一區，打開地圖就知道附近哪家不要再進去。",
+          "alt": "台北市的美食地圖，上面有三種形狀的圖釘"
+        },
+        {
+          "shot": 5,
+          "title": "連單品都記得",
+          "text": "哪道必點、哪道別再點，店家頁自動整理好，也會算出你在這家平均花多少。",
+          "alt": "店家頁，列出必點的雞肉咖哩和味噌湯，以及平均花費"
+        }
+      ],
+      "gallery": [
+        2,
+        3
+      ],
+      "audience": "常叫外送、常外食，又記不住哪家踩過雷的人。",
+      "pricing": "免費版可以記 30 家店，所有功能都能用。想記更多，一次買斷就沒有上限，沒有訂閱。",
+      "privacy": "資料只存在你的 iPhone，我們看不到。隨時可以匯出備份。",
+      "notes": []
+    },
+    "en": {
+      "job": "Remembers bad meals",
+      "line": "A private restaurant journal, so you never order from that awful place again.",
+      "intro": "The stars on the map came from other people. Write down what you thought, and stop relying on memory.",
+      "features": [
+        {
+          "shot": 4,
+          "title": "Tasty, so-so, never again",
+          "text": "Log each meal with one of three ratings. No agonizing over stars. Add photos, notes and what you spent if you want the details.",
+          "alt": "A visit record with Tasty selected"
+        },
+        {
+          "shot": 1,
+          "title": "See the bad ones on a map",
+          "text": "Each rating has its own pin. Open the map in any neighborhood and you'll know which doors not to walk through.",
+          "alt": "A food map of Taipei with three styles of pin"
+        },
+        {
+          "shot": 5,
+          "title": "It remembers the dishes too",
+          "text": "Rate single dishes and see what to order again and what to skip, along with how much you usually spend there.",
+          "alt": "A restaurant page listing dishes to order again and the average spent"
+        }
+      ],
+      "gallery": [
+        2,
+        3
+      ],
+      "audience": "People who eat out or order in a lot, and keep forgetting which place was the bad one.",
+      "pricing": "Free for up to 30 places, with every feature included. A one-time purchase removes the limit. No subscription.",
+      "privacy": "Your data stays on your iPhone, where we can't see it. You can export a backup anytime.",
+      "notes": []
+    }
+  },
+  {
+    "id": 6831484525,
+    "slug": "phone-checkup",
+    "color": "#157052",
+    "tone": "dark",
+    "devices": [
+      "iPhone",
+      "iPad"
+    ],
+    "privacy": "https://walilacow.github.io/EngieStudio-public-docs/mobilecheck/privacy.html",
+    "support": "https://walilacow.github.io/EngieStudio-public-docs/mobilecheck/support.html",
+    "peek": 1,
+    "zh": {
+      "job": "幫手機健檢",
+      "line": "照片、聯絡人、行事曆一次檢查完，要不要清由你決定。",
+      "intro": "手機空間快滿，卻不知道該刪什麼？它幫你找出值得整理的項目，說明原因，然後等你點頭。",
+      "features": [
+        {
+          "shot": 1,
+          "title": "一次看完整支手機",
+          "text": "照片、聯絡人、行事曆、提醒事項、儲存空間一起檢查，告訴你大約能清出多少，哪一類佔最多。",
+          "alt": "健檢結果，推估可清出 1.8 GB，其中最多的是相似照片"
+        },
+        {
+          "shot": 4,
+          "title": "連拍十張，留一張就好",
+          "text": "找出相似、重複、模糊的照片，建議你留比較清楚的那張。刪掉的照片會先進「最近刪除」，還來得及反悔。",
+          "alt": "相似照片選取畫面，四張裡有三張標為待刪"
+        },
+        {
+          "shot": 6,
+          "title": "照片不會離開手機",
+          "text": "全部在你的裝置上分析，不用帳號。按下「開始健檢」才會問權限，不給也能用其他檢查。相機和麥克風等你打開硬體自測時才問。",
+          "alt": "隱私說明畫面，寫著在裝置上分析、權限由你控制、刪除需由你確認"
+        }
+      ],
+      "gallery": [
+        2,
+        3,
+        5
+      ],
+      "audience": "空間快滿、照片和聯絡人很亂，又不想把資料交給雲端的人。",
+      "pricing": "檢查和所有建議都免費。要用 App 刪除、合併、壓縮影片，或把原況照片轉成靜態照片時，才需要 Pro，一次購買，支援家人共享，沒有訂閱，沒有廣告。",
+      "privacy": "不上傳照片或個人資料，也沒有分析或追蹤工具。",
+      "notes": [
+        "可清出的空間是推估值，不是精確的系統數字。",
+        "合併或刪除聯絡人無法復原，執行前會再次確認，也可以先備份。"
+      ]
+    },
+    "en": {
+      "job": "Checks your phone",
+      "line": "Photos, contacts and calendars checked in one go. What to clear out is up to you.",
+      "intro": "Running out of space and not sure what to delete? It finds what may be worth tidying, tells you why, then waits for your OK.",
+      "features": [
+        {
+          "shot": 1,
+          "title": "The whole phone in one pass",
+          "text": "It checks photos, contacts, calendars, reminders and storage together, then estimates how much space you could free and what takes up the most.",
+          "alt": "Checkup result estimating 1.8 GB to free, mostly similar photos"
+        },
+        {
+          "shot": 4,
+          "title": "Ten burst shots, one keeper",
+          "text": "It finds similar, duplicate and blurry photos and suggests keeping the clearest. Deleted photos go to Recently Deleted first, so you can change your mind.",
+          "alt": "Choosing similar photos, with three of four marked to delete"
+        },
+        {
+          "shot": 6,
+          "title": "Your photos stay on your phone",
+          "text": "Everything is analyzed on your device, with no account. Permissions are requested only when you start a check, and you can skip any of them. The hardware self-test asks for camera and microphone when you open it.",
+          "alt": "Privacy page explaining on-device analysis, access control and confirmation before deleting"
+        }
+      ],
+      "gallery": [
+        2,
+        3,
+        5
+      ],
+      "audience": "Anyone low on space with messy photos and contacts who would rather not hand them to the cloud.",
+      "pricing": "The checkup and every suggestion are free. Deleting, merging, converting or compressing in the app needs Pro, a one-time purchase that works with Family Sharing. No subscription, no ads.",
+      "privacy": "Photos and personal data are never uploaded. There are no analytics or tracking tools.",
+      "notes": [
+        "The space you can free is an estimate, not an exact system figure.",
+        "Merging or deleting contacts can't be undone. The app asks you to confirm first, and you can back them up."
+      ]
+    }
+  },
+  {
+    "id": 6824382832,
+    "slug": "meowmeow-sleep",
+    "color": "#1f2a5c",
+    "tone": "dark",
+    "devices": [
+      "iPhone"
+    ],
+    "privacy": "https://walilacow.github.io/EngieStudio-public-docs/meowsleep/privacy.html",
+    "support": "https://walilacow.github.io/EngieStudio-public-docs/meowsleep/support.html",
+    "peek": 1,
+    "zh": {
+      "job": "哄你睡覺",
+      "line": "雨聲放多久、什麼時候變安靜，排成一串你自己的睡前流程。",
+      "intro": "有人要雨聲，有人要白噪音，有人只想看著一片暗暗的星空。把它們照順序排好，按下開始，就可以躺平了。",
+      "features": [
+        {
+          "shot": 3,
+          "title": "像排積木一樣排睡前",
+          "text": "一步就是一個聲音加上播多久。時間軸看得到每段多長、預計幾點結束。換步時慢慢淡接，最後自己停。",
+          "alt": "雨夜放鬆流程，依序是遠方雷雨 20 分、室內聽雨 30 分、粉紅噪音 15 分"
+        },
+        {
+          "shot": 4,
+          "title": "挑一個聽了會想睡的",
+          "text": "白噪音、粉紅噪音、棕噪音，還有雨聲、海浪、火車、咖啡店、頌缽。每個都能先試聽。",
+          "alt": "選聲音的畫面，目前選了室內聽雨"
+        },
+        {
+          "shot": 5,
+          "title": "明天的事，先放這裡",
+          "text": "睡前把掛在心上的事寫下來，再躺下。早上還有由輕到重的溫柔鬧鐘叫你。",
+          "alt": "寫下明天要做的事，裡面有三件待辦"
+        }
+      ],
+      "gallery": [
+        1,
+        2
+      ],
+      "audience": "睡前需要固定儀式，想自己調配助眠聲音的人。",
+      "pricing": "一次買斷，沒有內購，沒有廣告。",
+      "privacy": "沒有帳號。流程和紀錄只存在你的手機裡，不會上傳。",
+      "notes": [
+        "喵喵好眠是放鬆輔助工具，不是醫療器材，不能診斷或治療任何睡眠問題。若長期睡不好，請諮詢醫師。"
+      ]
+    },
+    "en": {
+      "job": "Tucks you in",
+      "line": "Choose the sounds, set how long each one plays, and build your own bedtime routine.",
+      "intro": "Some people want rain. Some want white noise. Some just want to watch a dim, starry sky. Put them in order, tap Start, and lie down.",
+      "features": [
+        {
+          "shot": 3,
+          "title": "Stack your evening like blocks",
+          "text": "Each step is one sound and how long it plays. A timeline shows the length of every step and when the routine should end. Sounds crossfade gently, then stop on their own.",
+          "alt": "Rainy Night Wind-Down routine with thunderstorm, indoor rain and pink noise"
+        },
+        {
+          "shot": 4,
+          "title": "Find the sound that works on you",
+          "text": "White, pink and brown noise, plus rain, ocean waves, a train, a coffee shop and singing bowls. Preview any of them before you choose.",
+          "alt": "Choosing a sound, with Rain from Indoors selected"
+        },
+        {
+          "shot": 5,
+          "title": "Leave tomorrow here",
+          "text": "Write down what's on your mind before you lie down. In the morning, a gentle alarm starts soft and slowly gets louder.",
+          "alt": "A page for tomorrow's to-dos with three items written down"
+        }
+      ],
+      "gallery": [
+        1,
+        2
+      ],
+      "audience": "People who like a set routine before bed and want to mix their own sounds.",
+      "pricing": "One-time purchase. No in-app purchases, no ads.",
+      "privacy": "No account. Your routines and records stay on your phone and are never uploaded.",
+      "notes": [
+        "MeowMeow Sleep is a relaxation aid, not a medical device, and can't diagnose or treat any sleep condition. If you have trouble sleeping for a long time, please see a doctor."
+      ]
+    }
+  },
+  {
+    "id": 6818830977,
+    "slug": "wakeup-alarm",
+    "color": "#fff200",
+    "tone": "light",
+    "devices": [
+      "iPhone"
+    ],
+    "privacy": "https://walilacow.github.io/wakeupalarm-app/privacy.html",
+    "support": "https://walilacow.github.io/wakeupalarm-app/support.html",
+    "peek": 1,
+    "zh": {
+      "job": "叫你起床",
+      "line": "按掉也沒用的鬧鐘。數學題答對、記憶按鍵過關，它才會停。",
+      "intro": "鬧鐘響了，按掉，繼續睡。這個 App 就是來終結這件事的。",
+      "features": [
+        {
+          "shot": 1,
+          "title": "先連對 3 題數學",
+          "text": "國小三年級的程度，不難，但腦袋一定得開機。答錯就歸零，還要多算一題。",
+          "alt": "醒腦數學畫面，題目是 90 除以 9，已連對 2 題"
+        },
+        {
+          "shot": 4,
+          "title": "再過一關記憶按鍵",
+          "text": "看清楚按鈕閃的順序，照著按完。按錯就重來，位置還會重新洗牌。",
+          "alt": "記憶按鍵畫面，九個數字按鈕散在各處，5 正在發亮"
+        },
+        {
+          "shot": 6,
+          "title": "過關了，還會再查一次",
+          "text": "5 分鐘後問你「還醒著嗎？」，沒有回應就重新開始響。",
+          "alt": "畫面問還醒著嗎，要在 42 秒內按下我醒著"
+        },
+        {
+          "shot": 8,
+          "title": "挑一個你最受不了的",
+          "text": "防空警報、空氣喇叭、老式鬧鐘鈴、電子蜂鳴器。按停止只停這一次，30 分鐘內每 30 秒再響，也沒有貪睡按鈕。",
+          "alt": "設定鬧鐘畫面，鈴聲選了防空警報"
+        }
+      ],
+      "gallery": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "audience": "鬧鐘按掉就繼續睡的人。",
+      "pricing": "一次買斷，沒有內購。",
+      "privacy": "不需要登入，不連網路，不收集任何資料。",
+      "notes": [
+        "鬧鐘會照你裝置的音量響，睡前請把「鈴聲與提示」音量調大，也請不要戴耳機使用。",
+        "搭飛機、吃藥這類一定不能錯過的事，請不要只靠一個鬧鐘。"
+      ]
+    },
+    "en": {
+      "card": true,
+      "job": "Gets you up",
+      "line": "An alarm that only stops after you solve math problems and pass a memory test."
+    }
+  },
+  {
+    "id": 6818322979,
+    "slug": "what-to-eat",
+    "color": "#24102f",
+    "tone": "dark",
+    "devices": [
+      "iPhone"
+    ],
+    "privacy": "https://walilacow.github.io/what-to-eat-site/privacy.html",
+    "support": "https://walilacow.github.io/what-to-eat-site/support.html",
+    "peek": 1,
+    "zh": {
+      "job": "當擂台裁判",
+      "line": "不知道吃什麼，就讓附近兩家店上擂台，選到剩一家。",
+      "intro": "不用滑一長串清單，每次只要二選一。比較想吃的留下，另一家換新的挑戰者上來。",
+      "features": [
+        {
+          "shot": 1,
+          "title": "一次只比兩家",
+          "text": "照現在是早餐、午餐還是宵夜，從你附近挑店。走路、機車、汽車或外送，決定要找多遠。",
+          "alt": "早餐時間的擂台，兩家店並排對決"
+        },
+        {
+          "shot": 3,
+          "title": "擂台主留下來",
+          "text": "選到的繼續守擂台，一路比到你決定為止。常選的店它會記得。",
+          "alt": "目前領先的店出現去吃這家的按鈕"
+        },
+        {
+          "shot": 4,
+          "title": "決定了就出發",
+          "text": "店家頁可以直接開地圖導航、打電話、看照片和評論，或複製店名去外送 App 找。",
+          "alt": "店家頁，有地址、電話和導航按鈕"
+        }
+      ],
+      "gallery": [
+        2,
+        5
+      ],
+      "audience": "每天都在問「要吃什麼」的人。",
+      "pricing": "完全免費，沒有廣告，沒有內購。",
+      "privacy": "不用註冊，不追蹤。選過的店只存在你的手機裡；找店由 Apple 地圖處理，我們不收也不存你的位置。",
+      "notes": [
+        "店家資料來自 Apple 地圖，不一定有營業時間，出發前建議先確認。",
+        "外送功能是複製店名並開啟 Foodpanda 或 Uber Eats，不保證每家店都有外送。"
+      ]
+    },
+    "en": {
+      "card": true,
+      "job": "Referees dinner",
+      "line": "Two nearby restaurants enter the ring. Keep picking until one is left."
+    }
+  },
+  {
+    "id": 6827572658,
+    "slug": "meow-pimple-pop",
+    "color": "#ffdf20",
+    "tone": "light",
+    "devices": [
+      "iPhone",
+      "iPad"
+    ],
+    "privacy": "https://walilacow.github.io/EngieStudio-public-docs/pimplepop/privacy.html",
+    "support": "https://walilacow.github.io/EngieStudio-public-docs/pimplepop/support.html",
+    "peek": 8,
+    "zh": {
+      "job": "擠痘痘",
+      "line": "點一下、揉一揉，啵。給愛看擠痘影片的人放空用的小遊戲。",
+      "intro": "每一關是一張隨機組合的臉，上面藏著幾顆粉刺和痘痘。放大找、揉開它、擦乾淨，看它露出開心的表情。",
+      "features": [
+        {
+          "shot": 1,
+          "title": "永遠有下一張臉",
+          "text": "12,000 張不重複的臉，有大人小孩，也有貓、狗、兔子、熊、豬、倉鼠。",
+          "alt": "一張短髮戴髮箍的卡通臉，上面還剩 10 顆痘痘"
+        },
+        {
+          "shot": 4,
+          "title": "清乾淨，它會笑",
+          "text": "白頭點一下就破，黑頭揉一揉滑出來。每清完 10 張，超大的痘王就會登場。",
+          "alt": "整張臉清乾淨後開心地笑"
+        },
+        {
+          "shot": 6,
+          "title": "偶爾會遇到妖怪",
+          "text": "100 張稀有的妖怪臉，還有藏起來的彩蛋。31 個成就等你慢慢收集。",
+          "alt": "一張長著觸角和三隻眼睛的妖怪臉"
+        }
+      ],
+      "gallery": [
+        8,
+        7,
+        5
+      ],
+      "audience": "喜歡看擠痘影片，想放空紓壓的人。",
+      "pricing": "一次買斷，沒有廣告，沒有內購。",
+      "privacy": "不需要帳號，不連網。用照片做卡通臉時，只在你的裝置上分析，不儲存、不上傳。",
+      "notes": [
+        "這是遊戲，不是醫療建議；真的痘痘請不要自己擠。",
+        "有卡通的噴膿、流血動畫，不喜歡血可以把血腥程度切成「溫和」。"
+      ]
+    },
+    "en": {
+      "job": "Pops pimples",
+      "line": "Tap, rub, pop. A little game for people who love pimple-popping videos.",
+      "intro": "Every round is a randomly built face with a few blemishes hidden on it. Zoom in, pop them, wipe the skin clean, and watch it break into a smile.",
+      "features": [
+        {
+          "shot": 1,
+          "title": "There's always another face",
+          "text": "12,000 different faces, from kids to grandparents, plus cats, dogs, rabbits, bears, pigs and hamsters.",
+          "alt": "A cartoon face with short hair and a red headband, 10 blemishes left"
+        },
+        {
+          "shot": 4,
+          "title": "Clean it up and it smiles",
+          "text": "Tap a whitehead and it pops. Rub a blackhead and it slides out. Every 10 faces, a giant Pimple King shows up.",
+          "alt": "The same face smiling happily after every blemish is cleared"
+        },
+        {
+          "shot": 6,
+          "title": "Sometimes it's a monster",
+          "text": "Look out for 100 rare monster faces and a few hidden Easter eggs. There are 31 achievements to collect along the way.",
+          "alt": "A monster face with antennae and three eyes"
+        }
+      ],
+      "gallery": [
+        8,
+        7,
+        5
+      ],
+      "audience": "Fans of pimple-popping videos, and anyone who wants to switch off for a while.",
+      "pricing": "One-time purchase. No ads, no in-app purchases.",
+      "privacy": "No account and no internet connection needed. If you turn a photo into a cartoon face, it is analyzed on your device only and never saved or uploaded.",
+      "notes": [
+        "This is a game, not medical advice. Please don't pop real pimples with your fingers.",
+        "It shows cartoon pus and blood. If you're not a fan of blood, set the gore level to Gentle."
+      ]
+    }
+  }
+]

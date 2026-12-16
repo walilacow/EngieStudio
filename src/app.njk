@@ -1,0 +1,70 @@
+---
+pagination:
+  data: pages
+  size: 1
+  alias: entry
+permalink: "{{ entry.url }}"
+layout: base.njk
+eleventyComputed:
+  key: "{{ entry.key }}"
+---
+{% import "macros.njk" as ui %}
+{% set t = locales[entry.key] %}
+{% set app = entry.app %}
+{% set data = entry.data %}
+{% set copy = entry.copy %}
+<article class="app" style="--band: {{ app.color }}">
+<header class="app-head" data-tone="{{ app.tone }}">
+<div class="app-head-in">
+{{ ui.icon(app, t.region, true) }}
+<div>
+<p class="app-job">{{ copy.job }}</p>
+<h1>{{ data.name }}</h1>
+<p class="app-line">{{ copy.line }}</p>
+<div class="get"><p class="tag">{{ data | price(entry.key) }}</p><a class="badge" href="https://apps.apple.com/{{ t.region }}/app/id{{ app.id }}"><img src="{{ ('/assets/brand/appstore-' + t.badge + '-' + ('white' if app.tone == 'dark' else 'black') + '.svg') | url }}" width="120" height="40" alt="{{ t.badgeAlt }}{{ data.name }}"></a></div>
+</div>
+</div>
+</header>
+
+<p class="intro">{{ copy.intro }}</p>
+
+<div class="features">
+{% for feature in copy.features %}
+<section class="feature">
+<div class="feature-text"><h2>{{ feature.title }}</h2><p>{{ feature.text }}</p></div>
+<div class="frame" data-tone="{{ app.tone }}">{{ ui.shot(app, data, t.region, feature.shot, feature.alt, "250px", loop.first) }}</div>
+</section>
+{% endfor %}
+</div>
+
+<section class="more" aria-labelledby="more-shots">
+<h2 id="more-shots">{{ t.moreShots }}</h2>
+<div class="strip" tabindex="0" role="group" aria-labelledby="more-shots">
+{% for number in copy.gallery %}{{ ui.shot(app, data, t.region, number, data.name + t.moreShotsAlt + loop.index, "220px", false) }}{% endfor %}
+</div>
+</section>
+
+<section class="facts">
+<h2>{{ t.facts }}</h2>
+<dl>
+<div><dt>{{ t.audience }}</dt><dd>{{ copy.audience }}</dd></div>
+<div><dt>{{ t.pricing }}</dt><dd>{% if data.price > 0 %}{{ data | price(entry.key) }}{{ t.priceJoin }}{% endif %}{{ copy.pricing }}</dd></div>
+<div><dt>{{ t.data }}</dt><dd>{{ copy.privacy }}</dd></div>
+<div><dt>{{ t.requirements }}</dt><dd>{{ t.osBefore }}{{ data.minimumOs | osVersion }}{{ t.osAfter }}{{ app.devices | list(entry.key) }}</dd></div>
+<div><dt>{{ t.languages }}</dt><dd>{{ data.languages | languageNames(entry.key) | list(entry.key) }}</dd></div>
+<div><dt>{{ t.rating }}</dt><dd>{{ data.rating }}</dd></div>
+<div><dt>{{ t.version }}</dt><dd>{{ data.version }}{{ t.versionJoin }}{{ data.updated | longDate(entry.key) }}{{ t.versionAfter }}</dd></div>
+</dl>
+{% if copy.notes.length %}<div class="notes"><h3>{{ t.notes }}</h3><div>{% for note in copy.notes %}<p>{{ note }}</p>{% endfor %}</div></div>{% endif %}
+<p class="links"><a href="{{ app.privacy }}">{{ t.privacy }}</a><a href="{{ app.support }}">{{ t.support }}</a>{% if copy.extra %}<a href="{{ copy.extra.url }}">{{ copy.extra.label }}</a>{% endif %}</p>
+</section>
+</article>
+
+<nav class="others" aria-labelledby="others-title">
+<h2 id="others-title">{{ t.others }}</h2>
+<ul>
+{% for other in pages %}{% if other.key == entry.key and other.app.slug != app.slug %}
+<li><a href="{{ other.url | url }}"><img class="icon" src="{{ ('/assets/apps/' + other.app.slug + '/' + t.region + '/icon-160.webp') | url }}" width="160" height="160" alt="" loading="lazy"><span>{{ other.copy.job }}</span><small>{{ other.data.name }}</small></a></li>
+{% endif %}{% endfor %}
+</ul>
+</nav>

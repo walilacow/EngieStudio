@@ -1,0 +1,16 @@
+{
+  "name": "engiestudio-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch-store.mjs",
+    "share": "node scripts/make-share-images.mjs",
+    "build": "eleventy",
+    "dev": "eleventy --serve --port=8347",
+    "check": "node scripts/check-site.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.8",
+    "sharp": "0.35.6"
+  }
+}

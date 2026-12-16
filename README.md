@@ -1,0 +1,22 @@
+# EngieStudio
+
+小盜工作室的 App 介紹網站：https://walilacow.github.io/EngieStudio/
+
+## 常用指令
+
+| 指令 | 用途 |
+|---|---|
+| `npm ci` | 安裝套件 |
+| `npm run dev` | 本機預覽 http://localhost:8347/EngieStudio/ |
+| `npm run fetch` | 從 App Store 更新價格、版本與系統需求 |
+| `npm run fetch -- --images` | 連 icon 和截圖一起重抓，抓完要重新核對截圖說明 |
+| `npm run share` | 重做分享圖（需要 Google Chrome） |
+| `npm run build` | 產生網站到 `_site` |
+| `npm run check` | 檢查站內與外部連結、截圖編號、圖片說明 |
+
+## 新增一個 App
+
+1. 在 `src/_data/catalog.json` 加一筆，`id` 是 App Store 的 App ID。美國商店買不到的 App，`en` 用 `"card": true` 的簡短寫法。
+2. 依序執行 `npm run fetch -- --images`、`npm run share`、`npm run build`、`npm run check`。
+
+推到 `main` 會自動部署到 GitHub Pages。

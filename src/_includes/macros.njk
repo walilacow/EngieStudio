@@ -1,0 +1,10 @@
+{% macro shot(app, data, region, number, alt, sizes, eager) %}
+{%- set files = data.images.shots[number - 1] -%}
+{%- set folder = "/assets/apps/" + app.slug + "/" + region + "/" -%}
+<img class="shot" src="{{ (folder + files[0].file) | url }}" srcset="{{ (folder + files[0].file) | url }} {{ files[0].width }}w, {{ (folder + files[1].file) | url }} {{ files[1].width }}w" sizes="{{ sizes }}" width="{{ files[1].width }}" height="{{ files[1].height }}" alt="{{ alt }}"{% if not eager %} loading="lazy"{% endif %} decoding="async">
+{%- endmacro %}
+
+{% macro icon(app, region, eager) %}
+{%- set folder = "/assets/apps/" + app.slug + "/" + region + "/" -%}
+<img class="icon" src="{{ (folder + 'icon-512.webp') | url }}" srcset="{{ (folder + 'icon-160.webp') | url }} 160w, {{ (folder + 'icon-512.webp') | url }} 512w" sizes="(min-width: 800px) 220px, 150px" width="512" height="512" alt=""{% if not eager %} loading="lazy"{% endif %} decoding="async">
+{%- endmacro %}
